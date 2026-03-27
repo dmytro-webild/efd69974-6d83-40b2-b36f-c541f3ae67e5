@@ -133,7 +133,7 @@ export default function LandingPage() {
           name: "Bruno M.",
           role: "Empreendedor",
           testimonial: "Finalmente encontrei alguém que não apenas ouve, mas me orienta com ferramentas práticas.",
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-smiley-woman-nature_23-2149615167.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-smiley-woman-nature_23-2149615167.jpg?_wi=1",
         },
         {
           id: "3",
@@ -154,7 +154,7 @@ export default function LandingPage() {
           name: "Mariana L.",
           role: "Psicóloga",
           testimonial: "A abordagem estratégica do Eduardo é renovadora. Sinto-me muito mais capaz de lidar com meus desafios diários.",
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-smiley-woman-nature_23-2149615167.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-smiley-woman-nature_23-2149615167.jpg?_wi=2",
         },
       ]}
       title="Transformações reais"
